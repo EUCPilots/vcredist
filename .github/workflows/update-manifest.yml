@@ -264,6 +264,9 @@ jobs:
     needs: create-pull-request
     if: needs.create-pull-request.outputs.pr_number != ''
     uses: ./.github/workflows/validate-module.yml
+    permissions:
+      contents: read
+      checks: write
     with:
       ref: ${{ needs.create-pull-request.outputs.head_sha }}
       run_intune: false
