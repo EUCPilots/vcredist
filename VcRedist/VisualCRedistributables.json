@@ -1,6 +1,6 @@
 {
   "SchemaVersion": "1.0",
-  "Updated": "2026-12-16T10:41:57Z",
+  "Updated": "2026-12-16T10:43:25Z",
   "InstallOrder": [
     "2005",
     "2008",
@@ -36,8 +36,8 @@
     },
     {
       "Name": "Visual C++ v14 Redistributable (Arm64)",
-      "ProductCode": "{f3c64e2f-0e60-4973-bfbb-bde56fc107e1}",
-      "Version": "14.52.36029.0",
+      "ProductCode": "{d00b5a96-6549-4a06-bbdc-bc8d8c1960e9}",
+      "Version": "14.52.37025.0",
       "URL": "https://www.visualstudio.com/downloads/",
       "URI": "https://aka.ms/vc14/vc_redist.arm64.exe",
       "Release": "14",
