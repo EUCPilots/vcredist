@@ -42,7 +42,7 @@ Describe -Name "Manifest schema validation" {
 Describe -Name "AMD64 manifest tests" -Skip:$SkipAmd {
     Describe -Name "Manifest entry <Release> <Architecture>" -ForEach $ValidateCasesAmd64 {
         BeforeAll {
-            Get-InstalledVcRedist | Uninstall-VcRedist -Confirm:$false
+            Get-InstalledVcRedist | Uninstall-VcRedist -Confirm:$false -ErrorAction "SilentlyContinue"
 
             $VcManifest = Join-Path -Path $env:GITHUB_WORKSPACE -ChildPath "VcRedist\VisualCRedistributables.json"
             $CurrentManifest = Get-Content -Path $VcManifest -Raw | ConvertFrom-Json
@@ -78,7 +78,7 @@ Describe -Name "AMD64 manifest tests" -Skip:$SkipAmd {
 Describe -Name "ARM64 manifest tests" -Skip:$SkipArm {
     Describe -Name "Manifest entry <Release> <Architecture>" -ForEach $ValidateCasesArm64 {
         BeforeAll {
-            Get-InstalledVcRedist | Uninstall-VcRedist -Confirm:$false
+            Get-InstalledVcRedist | Uninstall-VcRedist -Confirm:$false -ErrorAction "SilentlyContinue"
 
             $VcManifest = Join-Path -Path $env:GITHUB_WORKSPACE -ChildPath "VcRedist\VisualCRedistributables.json"
             $CurrentManifest = Get-Content -Path $VcManifest -Raw | ConvertFrom-Json

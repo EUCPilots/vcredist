@@ -8,7 +8,7 @@ param ()
 
 BeforeDiscovery {
 	# Uninstall all currently installed Visual C++ Redistributables to ensure a clean test environment.
-	Get-InstalledVcRedist | Uninstall-VcRedist -Confirm:$false
+	Get-InstalledVcRedist | Uninstall-VcRedist -Confirm:$false -ErrorAction "SilentlyContinue"
 
 	$ModuleRoot = Split-Path -Path (Split-Path -Path $PSScriptRoot -Parent) -Parent
 	$ManifestPath = Join-Path -Path $ModuleRoot -ChildPath "VcRedist/VisualCRedistributables.json"
