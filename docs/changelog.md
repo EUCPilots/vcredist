@@ -1,5 +1,9 @@
 # Changelog
 
+## VERSION
+
+* Revert manifest to v14 version `14.52.37025.0` due to Microsoft rollback of VcRedist installer version [#258](https://github.com/EUCPilots/vcredist/issues/258)
+
 ## 5.0.10
 
 * Uses a remote VcRedist manifest by default [VisualCRedistributables.json](https://raw.githubusercontent.com/EUCPilots/vcredist/refs/heads/main/VcRedist/VisualCRedistributables.json) to enable the manifest to be updated without having to update the module
