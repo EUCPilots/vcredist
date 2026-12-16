@@ -1,6 +1,6 @@
 {
   "SchemaVersion": "1.0",
-  "Updated": "2026-11-15T10:36:26Z",
+  "Updated": "2026-12-16T10:41:57Z",
   "InstallOrder": [
     "2005",
     "2008",
@@ -15,8 +15,8 @@
   "Entries": [
     {
       "Name": "Visual C++ v14 Redistributable (x86)",
-      "ProductCode": "{a88f8d56-9d66-4c09-a714-3c6d83981361}",
-      "Version": "14.52.36029.0",
+      "ProductCode": "{91c7e929-5aa0-4c4d-86d6-ad48ffffdcac}",
+      "Version": "14.52.37025.0",
       "URL": "https://www.visualstudio.com/downloads/",
       "URI": "https://aka.ms/vc14/vc_redist.x86.exe",
       "Release": "14",
@@ -55,8 +55,8 @@
     },
     {
       "Name": "Visual C++ v14 Redistributable (x64)",
-      "ProductCode": "{be2c4202-8de2-4274-95c7-ef71b2bfdcad}",
-      "Version": "14.52.36029.0",
+      "ProductCode": "{3adf39a6-d5fc-4685-86b5-94f1f3cfec5c}",
+      "Version": "14.52.37025.0",
       "URL": "https://www.visualstudio.com/downloads/",
       "URI": "https://aka.ms/vc14/vc_redist.x64.exe",
       "Release": "14",
