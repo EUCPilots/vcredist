@@ -1,6 +1,6 @@
 # Changelog
 
-## VERSION
+## 5.0.11
 
 * Revert manifest to v14 version `14.52.37025.0` due to Microsoft rollback of VcRedist installer version [#258](https://github.com/EUCPilots/vcredist/issues/258)
 
